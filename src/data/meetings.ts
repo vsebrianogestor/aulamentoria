@@ -283,11 +283,12 @@ export const meetings: Meeting[] = [
     date: "13/10",
     description:
       "Organização da rotina futura, próximos testes e plano de ação para a continuidade da operação interna.",
-    released: false,
-    recordingUrl: "",
+    released: true,
+    recordingUrl:
+      "https://drive.google.com/file/d/1q8UnLt0-JL7BDIuTE0ecCuC4w-iILsFz/view?usp=sharing",
     transcriptUrl: "",
     extraMaterialUrl: "",
-    boardUrl: "",
+    boardUrl: "/materiais/aula-12-lousa.pdf",
     taskFormUrl: "",
   },
 ];
