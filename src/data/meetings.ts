@@ -191,9 +191,9 @@ export const meetings: Meeting[] = [
       "https://drive.google.com/file/d/1lYRVsdb_ftEUuqZDTv2tyuLi6l9CYlxF/view?usp=sharing",
     transcriptUrl:
       "https://docs.google.com/document/d/1fc8O7QmE1z7UKudtXiPXJkVxccva7b3jIMZTsna50JE/edit?usp=sharing",
-    extraMaterialUrl: "",
+    extraMaterialUrl: "/materiais/aula-extra-material-extra.pdf",
     boardUrl: "/materiais/aula-extra-lousa.pdf",
-    taskFormUrl: "",
+    taskFormUrl: "https://tally.so/r/EqzAKo",
     extraResourcesLabel: "Materiais complementares",
     extraResources: [
       {
@@ -286,7 +286,7 @@ export const meetings: Meeting[] = [
     released: true,
     recordingUrl:
       "https://drive.google.com/file/d/1q8UnLt0-JL7BDIuTE0ecCuC4w-iILsFz/view?usp=sharing",
-    transcriptUrl: "",
+    transcriptUrl: "/materiais/aula-12-transcricao.pdf",
     extraMaterialUrl: "",
     boardUrl: "/materiais/aula-12-lousa.pdf",
     taskFormUrl: "",
