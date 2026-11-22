@@ -272,9 +272,9 @@ export const meetings: Meeting[] = [
     recordingUrl:
       "https://drive.google.com/file/d/16AUhbaj_X2yMcK9JpwWp2T9ahGEPQiTF/view?usp=sharing",
     transcriptUrl: "",
-    extraMaterialUrl: "",
+    extraMaterialUrl: "/materiais/aula-11-material-extra.pdf",
     boardUrl: "/materiais/aula-11-lousa.pdf",
-    taskFormUrl: "",
+    taskFormUrl: "https://tally.so/r/Yj4Qrv",
   },
   {
     id: 13,
