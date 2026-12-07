@@ -287,8 +287,8 @@ export const meetings: Meeting[] = [
     recordingUrl:
       "https://drive.google.com/file/d/1q8UnLt0-JL7BDIuTE0ecCuC4w-iILsFz/view?usp=sharing",
     transcriptUrl: "/materiais/aula-12-transcricao.pdf",
-    extraMaterialUrl: "",
+    extraMaterialUrl: "/materiais/aula-12-material-extra.pdf",
     boardUrl: "/materiais/aula-12-lousa.pdf",
-    taskFormUrl: "",
+    taskFormUrl: "https://tally.so/r/BEXpGR",
   },
 ];
