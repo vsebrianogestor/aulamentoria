@@ -122,6 +122,8 @@ export const meetings: Meeting[] = [
     extraMaterialUrl: "/materiais/aula-05-material-extra.pdf",
     boardUrl: "/materiais/aula-05-lousa.pdf",
     taskFormUrl: "https://tally.so/r/VL6KLM",
+    taskCorrectionUrl:
+      "https://drive.google.com/file/d/1-XEH5rzh162KaTKhXed0u409rSTaqBLp/view?usp=sharing",
   },
   {
     id: 6,
@@ -138,8 +140,6 @@ export const meetings: Meeting[] = [
     extraMaterialUrl: "/materiais/aula-06-material-extra.pdf",
     boardUrl: "/materiais/aula-06-lousa.pdf",
     taskFormUrl: "https://tally.so/r/Zj7vy5",
-    taskCorrectionUrl:
-      "https://drive.google.com/file/d/1-XEH5rzh162KaTKhXed0u409rSTaqBLp/view?usp=sharing",
   },
   {
     id: 7,
