@@ -16,6 +16,12 @@ export interface Meeting {
   boardUrl: string; // link da lousa/quadro do encontro (vazio => botão desativado)
   taskFormUrl: string; // link do formulário Tally da tarefa (vazio => botão desativado)
   /**
+   * Marque como `true` quando o encontro simplesmente NÃO TEM tarefa (não é
+   * uma tarefa ainda pendente). Remove o botão de tarefa do modal, em vez de
+   * mostrá-lo desativado. Padrão: `false` (mostra desativado se vazio).
+   */
+  noTask?: boolean;
+  /**
    * Correção da tarefa (opcional). Quando preenchido, adiciona o botão
    * "Correção da tarefa" no modal. Fica oculto quando não há correção
    * (ex.: encontros corrigidos ao vivo na aula).

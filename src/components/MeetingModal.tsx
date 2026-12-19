@@ -153,11 +153,13 @@ export function MeetingModal({ meeting, onClose, onOpenTask }: MeetingModalProps
             </>
           )}
 
-          <ResourceButton
-            label="Acessar e realizar a tarefa"
-            icon={PenLine}
-            onClick={hasTaskForm ? () => onOpenTask(meeting) : undefined}
-          />
+          {!meeting.noTask && (
+            <ResourceButton
+              label="Acessar e realizar a tarefa"
+              icon={PenLine}
+              onClick={hasTaskForm ? () => onOpenTask(meeting) : undefined}
+            />
+          )}
           {meeting.taskCorrectionUrl && (
             <ResourceButton
               label="Correção da tarefa"

@@ -234,6 +234,7 @@ export const meetings: Meeting[] = [
     extraMaterialUrl: "",
     boardUrl: "/materiais/aula-10-lousa.pdf",
     taskFormUrl: "",
+    noTask: true,
     parts: [
       {
         label: "Parte 1",
